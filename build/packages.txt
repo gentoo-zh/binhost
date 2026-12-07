@@ -92,6 +92,7 @@ dev-python/pygls
 dev-python/pypinyin
 dev-python/pyqt6-charts
 dev-python/pyrime
+dev-python/pyside6-fluent-widgets
 dev-python/qasync
 dev-python/simplesat
 dev-python/telethon
