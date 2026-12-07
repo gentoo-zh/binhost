@@ -68,6 +68,7 @@ dev-python/conda-libmamba-solver
 dev-python/conda-package-handling
 dev-python/conda-package-streaming
 dev-python/daff
+dev-python/darkdetect
 dev-python/edalize
 dev-python/feeluown-bilibili
 dev-python/fluent-runtime
