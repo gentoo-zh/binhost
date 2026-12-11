@@ -138,6 +138,7 @@ media-video/tsukimi
 media-video/wiliwili
 net-analyzer/dstp
 net-analyzer/nali
+net-analyzer/nasmon
 net-analyzer/nexttrace
 net-analyzer/pwru
 net-analyzer/realitlscanner
