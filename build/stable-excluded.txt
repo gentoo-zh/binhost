@@ -18,3 +18,4 @@ dev-util/herdr	build dependency >=dev-lang/zig-bin-0.15.2 is ~amd64 only
 dev-util/termux-language-server	runtime dependency dev-python/lsprotocol is ~amd64 only
 net-misc/eternalterminal	runtime dependency dev-cpp/simpleini is ~amd64 only
 net-proxy/clash-verge-rev	build dependency >=dev-lang/rust-bin-1.99 is ~amd64 only
+x11-terms/sumie	build dependency dev-lang/zig-0.17.1 is ~amd64 only
