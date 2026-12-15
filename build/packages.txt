@@ -217,6 +217,7 @@ x11-misc/extramaus
 x11-misc/flatpak-xdg-utils
 x11-misc/picom-jonaburg
 x11-terms/blackbox-terminal
+x11-terms/sumie
 x11-themes/mint-themes
 x11-themes/nordic
 x11-wm/hypr
