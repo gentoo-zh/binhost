@@ -94,6 +94,7 @@ dev-python/qasync
 dev-python/simplesat
 dev-python/telethon
 dev-python/textual
+dev-python/xdg-base-dirs
 dev-util/asdf-vm
 dev-util/binsider
 dev-util/cmakerc
