@@ -12,3 +12,4 @@ x11-base/xorg-server   xvfb
 dev-lang/rust          llvm_targets_BPF rust_sysroots_bpf
 net-libs/webkit-gtk     keyring
 dev-cpp/sdbus-c++      tools
+dev-python/pyside      multimedia
