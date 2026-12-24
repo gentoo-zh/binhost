@@ -144,7 +144,7 @@ jobs:
           git archive "$(git merge-base "origin/${target}" HEAD)" builders | tar -x -C /tmp/base
           docker run --rm -v "${PWD}:/src:ro" -v /tmp/base:/base:ro \
             -e PORTAGE_REPOSITORIES="$(printf '[DEFAULT]\nmain-repo = gentoo\n[gentoo]\nlocation = /var/db/repos/gentoo\n[gentoo-zh]\nlocation = /var/db/repos/gentoo-zh\n')" \
-            gentoo/stage3@sha256:512f766577179a7768b4243eb030d25292d1b3bb5bdf306d58ffe1e58a54bf0d \
+            gentoo/stage3@sha256:3e334fb059570302f925d2fdad8493ce1a0dcbe197fdbb9783e5326a788a4024 \
             bash -ec '
               mkdir -p /var/db/repos/gentoo-zh
               wget -qO- https://github.com/gentoo-zh/overlay/archive/refs/heads/master.tar.gz |
