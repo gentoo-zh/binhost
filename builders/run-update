@@ -4,10 +4,21 @@ set -e
 
 emerge -uDN --changed-deps --backtrack=100 --exclude virtual/dist-kernel @world
 
+rebuilt=
+mapfile -t badlibs < <(portageq list_preserved_libs /)
+
+if (( ${#badlibs[@]} > 0 )); then
+	rebuilt=$(emerge -pq --usepkg-exclude '*/*' @preserved-rebuild)
+	emerge --oneshot --usepkg-exclude '*/*' @preserved-rebuild
+fi
+
 for cpv in $(qlist -Iv net-libs/webkit-gtk); do
-	USE=-systemd emerge -pv --oneshot --usepkg --binpkg-respect-use=y "=${cpv}" 2>/dev/null |
-		grep -q '^\[binary.* net-libs/webkit-gtk-' ||
-		USE=-systemd emerge --oneshot --nodeps --buildpkgonly --usepkg-exclude net-libs/webkit-gtk "=${cpv}"
+	if [[ ${rebuilt} != *"${cpv}"* ]] &&
+		USE=-systemd emerge -pv --oneshot --usepkg --binpkg-respect-use=y "=${cpv}" 2>/dev/null |
+			grep -q '^\[binary.* net-libs/webkit-gtk-'; then
+		continue
+	fi
+	USE=-systemd emerge --oneshot --nodeps --buildpkgonly --usepkg-exclude net-libs/webkit-gtk "=${cpv}"
 done
 
 CLEAN_DELAY=0 emerge --depclean --quiet-unmerge-warn
