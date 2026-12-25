@@ -106,7 +106,6 @@ dev-python/xdg-base-dirs
 dev-util/asdf-vm
 dev-util/binsider
 dev-util/cmakerc
-dev-util/codex
 dev-util/execstack
 dev-util/fvm
 dev-util/gitea-cli
