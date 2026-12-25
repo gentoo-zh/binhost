@@ -32,3 +32,4 @@ dev-libs/singleapplication	overlay 的 package.mask 屏蔽了全部版本
 x11-misc/9menu	LICENSE 为 9wm，不属于 @BINARY-REDISTRIBUTABLE，构建容器的 ACCEPT_LICENSE 屏蔽了它
 net-proxy/daed	overlay 的 package.mask 屏蔽了全部版本
 net-im/linuxqq-wayland-fix	依赖的 net-im/tencent-qq 许可证为 Tencent-QQ 且 RESTRICT=bindist，两个频道都无法满足依赖
+dev-util/codex	单个 rustc 进程占用近 14 GB 内存，与其他软件包并行构建时会耗尽构建机内存
