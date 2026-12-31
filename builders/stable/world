@@ -100,7 +100,6 @@ dev-util/binsider
 dev-util/cmakerc
 dev-util/execstack
 dev-util/fvm
-dev-util/gitea-cli
 dev-util/mamba
 dev-util/osc
 dev-util/pack-cli
@@ -160,7 +159,6 @@ net-misc/tsshd
 net-p2p/n2n
 net-p2p/qbittorrent-enhanced
 net-proxy/bore
-net-proxy/cgproxy
 net-proxy/clash-rs
 net-proxy/dae
 net-proxy/honk
